@@ -1,0 +1,90 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,400;1,600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Smooch+Sans:wght@300;400;500;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f5e6d3;
+  color: #5c3317;
+  font-family: Arial, sans-serif;
+}
+
+.portfolio-page {
+  min-height: 100vh;
+}
+
+.hero {
+  min-height: 100vh;
+  padding: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.eyebrow {
+  color: #a2673f;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  font-size: 17.6px;
+  margin-bottom: 24px;
+
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 90px;
+  line-height: 1;
+  margin-bottom: 24px;
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  font-weight: 600;
+  /* letter-spacing: -2px; */
+}
+
+.hero-text {
+  max-width: 600px;
+  font-size: 20px;
+  line-height: 1.5;
+  color: #7a4d2a;
+  margin-bottom: 36px;
+
+  font-family: "Smooch Sans", sans-serif;
+  /* font-family: 'Bebas Neue', sans-serif; */
+  font-weight: 900;
+  letter-spacing: px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 24px;
+}
+
+button {
+  padding: 14px 28px;
+  border: none;
+  background: #5c3317;
+  color: #f5e6d3;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  border-radius: 50px;
+}
+
+button:hover {
+  background: #7a4d2a;
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(92, 51, 23, 0.2);
+  opacity: 0.9;
+}
+
